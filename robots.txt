@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /tests/
+Disallow: /functions/
+
+Sitemap: https://biz.1yeol.com/sitemap.xml

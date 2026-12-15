@@ -1,0 +1,8 @@
+screenshots/
+tools/source/
+tests/fixtures/
+tests/_out/
+__pycache__/
+*.pyc
+.wrangler/
+.DS_Store
