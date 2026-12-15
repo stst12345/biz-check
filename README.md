@@ -82,3 +82,7 @@ LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 tools/verify_l
 - 금리·한도·접수 일정은 분기/연도마다 바뀝니다. `data/programs.json`의 `terms`·`schedule`·`source`만 갱신하면 화면에 바로 반영됩니다.
 - 2026년 접수가 끝난 사업은 카드에 `2026년 마감` + 다음 공고 시기를 표시합니다.
 - 애드센스: `ca-pub-3132562341790872` / 슬롯 `8819669929` 3곳. 광고가 채워지지 않으면(`data-ad-status="unfilled"`) 영역을 얇은 점선 띠로 축소해 빈 박스가 남지 않습니다.
+
+---
+
+배포: Cloudflare Pages · Git 자동배포(`main` 푸시 시 자동 반영, 빌드 명령 없음) · 2026-12-15 연결
